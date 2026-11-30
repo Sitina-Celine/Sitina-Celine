@@ -231,15 +231,15 @@ on failure: keep last good result, never load bad data
 
 <!-- F1:START -->
 
-**Las Vegas Grand Prix** (season 2026, round 21, 2026-11-22)
+**Qatar Grand Prix** (season 2026, round 22, 2026-11-29)
 
 | Pos | Driver | Team | Time / Status |
 | --- | --- | --- | --- |
-| 1 | Max Verstappen | Red Bull | 1:27:39.624 |
-| 2 | Lando Norris | McLaren | +0.639 |
-| 3 | Oscar Piastri | McLaren | +1.529 |
+| 1 | Andrea Kimi Antonelli | Mercedes | 1:23:58.209 |
+| 2 | George Russell | Mercedes | +31.476 |
+| 3 | Oscar Piastri | McLaren | +33.017 |
 
-<sub>Pipeline last ran: 2026-11-23 16:36 UTC. Source: Jolpica F1 API.</sub>
+<sub>Pipeline last ran: 2026-11-30 17:31 UTC. Source: Jolpica F1 API.</sub>
 
 <!-- F1:END -->
 
