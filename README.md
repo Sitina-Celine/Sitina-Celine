@@ -231,15 +231,15 @@ on failure: keep last good result, never load bad data
 
 <!-- F1:START -->
 
-**Qatar Grand Prix** (season 2026, round 22, 2026-11-29)
+**Abu Dhabi Grand Prix** (season 2026, round 23, 2026-12-06)
 
 | Pos | Driver | Team | Time / Status |
 | --- | --- | --- | --- |
-| 1 | Andrea Kimi Antonelli | Mercedes | 1:23:58.209 |
-| 2 | George Russell | Mercedes | +31.476 |
-| 3 | Oscar Piastri | McLaren | +33.017 |
+| 1 | Max Verstappen | Red Bull | 1:27:36.635 |
+| 2 | Oscar Piastri | McLaren | +1.672 |
+| 3 | Andrea Kimi Antonelli | Mercedes | +2.315 |
 
-<sub>Pipeline last ran: 2026-11-30 17:31 UTC. Source: Jolpica F1 API.</sub>
+<sub>Pipeline last ran: 2026-12-07 17:39 UTC. Source: Jolpica F1 API.</sub>
 
 <!-- F1:END -->
 
