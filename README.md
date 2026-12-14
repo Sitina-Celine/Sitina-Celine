@@ -239,7 +239,7 @@ on failure: keep last good result, never load bad data
 | 2 | Oscar Piastri | McLaren | +1.672 |
 | 3 | Andrea Kimi Antonelli | Mercedes | +2.315 |
 
-<sub>Pipeline last ran: 2026-12-07 17:39 UTC. Source: Jolpica F1 API.</sub>
+<sub>Pipeline last ran: 2026-12-14 23:38 UTC. Source: Jolpica F1 API.</sub>
 
 <!-- F1:END -->
 
